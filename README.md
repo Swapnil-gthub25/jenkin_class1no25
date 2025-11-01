@@ -1,0 +1,1 @@
+# jenkin_class1no25
